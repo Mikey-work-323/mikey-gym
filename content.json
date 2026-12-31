@@ -1,0 +1,128 @@
+{
+  "fights": [
+    {
+      "id": "f-2021-11-sanda",
+      "date": "2021-11",
+      "title": "散打比賽",
+      "result": "第五名",
+      "resultType": "other",
+      "photo": "assets/sanda-2021.jpg",
+      "video": "https://youtu.be/9Qj5JOV4OIE"
+    },
+    {
+      "id": "f-2022-06-hualien",
+      "date": "2022-06",
+      "title": "洄瀾勇士",
+      "result": "優勝",
+      "resultType": "win",
+      "photo": "assets/hualien-2022.jpg",
+      "video": "https://youtu.be/3quMwaxalPc"
+    },
+    {
+      "id": "f-2022-09-t1",
+      "date": "2022-09",
+      "title": "T1 積分賽",
+      "result": "優勝",
+      "resultType": "win",
+      "photo": "assets/t1-2022.jpg",
+      "video": "https://youtu.be/hS_cC6bJrR8"
+    },
+    {
+      "id": "f-2023-04-wotd",
+      "date": "2023-04",
+      "title": "WOTD-ETD09",
+      "result": "敗",
+      "resultType": "loss",
+      "photo": "assets/wotd-2023.jpg",
+      "video": "https://youtu.be/Zio9CKxsOt8"
+    },
+    {
+      "id": "f-2024-02-t1",
+      "date": "2024-02",
+      "title": "T1 積分賽",
+      "result": "優勝",
+      "resultType": "win",
+      "photo": "assets/t1-2024-02.jpg",
+      "video": "https://youtu.be/_y54dHqHZt4"
+    },
+    {
+      "id": "f-2024-05-t1",
+      "date": "2024-05",
+      "title": "T1 積分賽",
+      "result": "敗",
+      "resultType": "loss",
+      "photo": "assets/t1-2024-05.jpg",
+      "video": "https://youtu.be/mooF6IBMEO4"
+    }
+  ],
+  "students": [
+    {
+      "id": "s-2022-12-punchup01",
+      "date": "2022-12",
+      "title": "Punch up01－竹北站",
+      "result": "學生敗北",
+      "resultType": "loss",
+      "photo": "assets/student-punchup01.jpg",
+      "video": "https://youtu.be/pI5ZcrFt_Zo"
+    },
+    {
+      "id": "s-2023-06-punchup03",
+      "date": "2023-06",
+      "title": "Punch up03－花蓮站",
+      "result": "學生敗北",
+      "resultType": "loss",
+      "photo": "assets/student-punchup03.jpg",
+      "video": "https://youtu.be/XyM9TMOsMmM"
+    },
+    {
+      "id": "s-2023-12-punchup04",
+      "date": "2023-12",
+      "title": "Punch up04－台南站",
+      "result": "學生獲勝",
+      "resultType": "win",
+      "photo": "assets/student-punchup04.jpg",
+      "video": "https://youtu.be/U55RzC1lh18"
+    }
+  ],
+  "certs": [
+    {
+      "id": "c-2011-10-climbing",
+      "date": "2011-10",
+      "title": "初級攀岩證書（攀岩與確保）",
+      "issuer": "ECOPOWER 野地能量",
+      "photo": ""
+    },
+    {
+      "id": "c-2020-08-isca",
+      "date": "2020-08",
+      "title": "國際 C 級健身教練",
+      "issuer": "ISCA 國際運動教練協會",
+      "photo": ""
+    },
+    {
+      "id": "c-2022-12-apt",
+      "date": "2022-12",
+      "title": "高級私人健身教練（Advanced Personal Fitness Trainer）",
+      "issuer": "AASFP 亞洲運動及體適能專業學院・已續證至 2028 年 12 月",
+      "photo": ""
+    },
+    {
+      "id": "c-2024-12-ffc",
+      "date": "2024-12",
+      "title": "體適能指導員 C 級（Fitness Fundamental）",
+      "issuer": "AASFP 亞洲運動及體適能專業學院",
+      "photo": ""
+    },
+    {
+      "id": "c-2025-01-boxingfit",
+      "date": "2025-01",
+      "title": "Boxing Fit 拳擊體適能",
+      "issuer": "AASFP 亞洲運動及體適能專業學院",
+      "photo": ""
+    }
+  ],
+  "line": {
+    "qr": "assets/line-qr.png",
+    "url": ""
+  }
+}
